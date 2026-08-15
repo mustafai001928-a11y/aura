@@ -1,0 +1,6 @@
+{
+  "name": "AURA Nightclub & Lounge Miami",
+  "description": "الموقع الرسمي لديسكو ونايت كلوب أورا في ميامي، الولايات المتحدة الأمريكية - الفعاليات والموسيقى الحية، أجنحة VIP، قائمة المشروبات والموقع مع بيانات التواصل الافتراضية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
